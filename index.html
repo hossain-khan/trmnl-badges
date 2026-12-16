@@ -227,7 +227,7 @@
           <input
             type="text"
             id="recipeInput"
-            placeholder="Enter recipe URL (e.g., https://trmnl.com/recipes/9917) or ID (9917)"
+            placeholder="Enter recipe URL (e.g., https://trmnl.com/recipes/my-recipe-9917) or ID (9917)"
             required
           />
           <div class="hint-feedback-row">
@@ -764,9 +764,9 @@
         // Remove whitespace
         input = input.trim();
 
-        // If it's a URL, extract the ID
+        // If it's a URL, extract the ID (supports both /recipes/1234 and /recipes/plugin-slug-1234)
         if (input.includes('/')) {
-          const match = input.match(/\/recipes\/(\d+)/);
+          const match = input.match(/\/recipes\/(?:[^/?#]*-)?(\d+)(?:[/?#.]|$)/);
           return match ? match[1] : null;
         }
 
