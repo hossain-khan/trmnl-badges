@@ -7,9 +7,7 @@
   "main": "index.js",
   "scripts": {
     "build:assets": "node -e \"const fs = require('fs'); fs.rmSync('dist', { recursive: true, force: true }); fs.mkdirSync('dist', { recursive: true }); for (const f of ['index.html', 'author-badge.html', 'llms.txt']) fs.copyFileSync(f, 'dist/' + f); fs.cpSync('assets', 'dist/assets', { recursive: true });\"",
-    "predeploy": "npm run build:assets",
     "deploy": "wrangler deploy --minify",
-    "predev": "npm run build:assets",
     "dev": "wrangler dev --minify",
     "test": "vitest",
     "validate:html": "html-validate index.html author-badge.html",
