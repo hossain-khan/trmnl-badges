@@ -98,7 +98,7 @@ Response format:
 Usage with shields.io:
 
 ```markdown
-[![Health](https://img.shields.io/endpoint?url=https://trmnl-badges.gohk.xyz/health-badge)](https://trmnl-badges.gohk.xyz/health)
+[![Health](https://img.shields.io/endpoint?url=https://badges.trmnl.us/health-badge)](https://badges.trmnl.us/health)
 ```
 
 Related endpoints:
@@ -111,34 +111,34 @@ Related endpoints:
 
 ```
 # Installs badge
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496
+https://badges.trmnl.us/badge/installs?recipe=28496
 
 # Forks badge
-https://trmnl-badges.gohk.xyz/badge/forks?recipe=28496
+https://badges.trmnl.us/badge/forks?recipe=28496
 
 # Connections badge
-https://trmnl-badges.gohk.xyz/badge/connections?recipe=28496
+https://badges.trmnl.us/badge/connections?recipe=28496
 
 # Total badges served counter
-https://trmnl-badges.gohk.xyz/badge/counter
+https://badges.trmnl.us/badge/counter
 
 # With pretty formatting
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&pretty
+https://badges.trmnl.us/badge/installs?recipe=28496&pretty
 
 # With custom label
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&label=Downloads
+https://badges.trmnl.us/badge/installs?recipe=28496&label=Downloads
 
 # Author badges (combined stats)
-https://trmnl-badges.gohk.xyz/badge/recipes?userId=364
-https://trmnl-badges.gohk.xyz/badge/installs?userId=364
-https://trmnl-badges.gohk.xyz/badge/forks?userId=364
-https://trmnl-badges.gohk.xyz/badge/connections?userId=364
+https://badges.trmnl.us/badge/recipes?userId=364
+https://badges.trmnl.us/badge/installs?userId=364
+https://badges.trmnl.us/badge/forks?userId=364
+https://badges.trmnl.us/badge/connections?userId=364
 ```
 
 #### Stats API
 
 ```
-https://trmnl-badges.gohk.xyz/api/stats?recipe=28496
+https://badges.trmnl.us/api/stats?recipe=28496
 ```
 
 Returns:
@@ -162,7 +162,7 @@ Returns:
 #### User Recipes API
 
 ```
-https://trmnl-badges.gohk.xyz/api/recipes?user_id=364
+https://badges.trmnl.us/api/recipes?user_id=364
 ```
 
 Returns all recipes for the given user with their stats.
@@ -187,7 +187,7 @@ npm run deploy
 
 # The service will be deployed to:
 # - https://trmnl-badges.hk-c91.workers.dev (Workers URL)
-# - https://trmnl-badges.gohk.xyz (Custom domain)
+# - https://badges.trmnl.us (Custom domain)
 ```
 
 ## Technology Stack

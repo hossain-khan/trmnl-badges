@@ -1,5 +1,5 @@
 [![CI](https://github.com/hossain-khan/trmnl-badges/actions/workflows/ci.yml/badge.svg)](https://github.com/hossain-khan/trmnl-badges/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/github/hossain-khan/trmnl-badges/graph/badge.svg?token=TWWWM4OMY4)](https://codecov.io/github/hossain-khan/trmnl-badges) [![Health](https://img.shields.io/endpoint?url=https://trmnl-badges.gohk.xyz/health-badge)](https://trmnl-badges.gohk.xyz/health) [![Badges Served Counter](https://trmnl-badges.gohk.xyz/badge/counter)](https://hossain-khan.github.io/trmnl-badges/) [![](https://badgen.net/github/release/hossain-khan/trmnl-badges/stable)](https://github.com/hossain-khan/trmnl-badges/releases)
+[![codecov](https://codecov.io/github/hossain-khan/trmnl-badges/graph/badge.svg?token=TWWWM4OMY4)](https://codecov.io/github/hossain-khan/trmnl-badges) [![Health](https://img.shields.io/endpoint?url=https://badges.trmnl.us/health-badge)](https://badges.trmnl.us/health) [![Badges Served Counter](https://badges.trmnl.us/badge/counter)](https://badges.trmnl.us/) [![](https://badgen.net/github/release/hossain-khan/trmnl-badges/stable)](https://github.com/hossain-khan/trmnl-badges/releases)
 
 # TRMNL Badges
 
@@ -29,8 +29,8 @@ Dynamic SVG badges displaying statistics for [TRMNL](https://trmnl.com/) [recipe
 > [!NOTE]  
 > 🎨 **Try the Interactive Badge Builder** 🛠️
 >
-> - 🧰 **[TRMNL Badge Builder](https://hossain-khan.github.io/trmnl-badges/)**: An easy, visual way to create and customize badges with live previews.
-> - 👤 **[Author Badge Builder](https://hossain-khan.github.io/trmnl-badges/author-badge.html)**: Generate combined badges for you and all your recipes.
+> - 🧰 **[TRMNL Badge Builder](https://badges.trmnl.us/)**: An easy, visual way to create and customize badges with live previews.
+> - 👤 **[Author Badge Builder](https://badges.trmnl.us/author-badge.html)**: Generate combined badges for you and all your recipes.
 
 <img width="2898" height="2894" alt="Builder Demo" src="https://github.com/user-attachments/assets/f0e15b2c-51a8-4bcc-9fdd-59d5b8486c87" />
 
@@ -52,13 +52,13 @@ https://trmnl.com/recipes/28496
 
 | Badge Type         | Code                                                                                                                | Preview                                                                                                           |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Installs**       | `![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496)`                                            | ![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496)                                            |
-| **Forks**          | `![Forks](https://trmnl-badges.gohk.xyz/badge/forks?recipe=28496)`                                                  | ![Forks](https://trmnl-badges.gohk.xyz/badge/forks?recipe=28496)                                                  |
-| **Connections**    | `![Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=28496)`                                      | ![Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=28496)                                      |
-| **Pretty Format**  | `![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=9917&pretty)`                                      | ![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=9917&pretty)                                      |
-| **Custom Label**   | `![Downloads](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&label=Download%20Count)`                    | ![Downloads](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&label=Download%20Count)                    |
-| **Linked Badge**   | `[![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496)](https://trmnl.com/recipes/28496)`         | [![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496)](https://trmnl.com/recipes/28496)         |
-| **Customizations** | `![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&glyph=white&color=D03EB5&labelColor=537BCA)` | ![Installs](https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&glyph=white&color=D03EB5&labelColor=537BCA) |
+| **Installs**       | `![Installs](https://badges.trmnl.us/badge/installs?recipe=28496)`                                            | ![Installs](https://badges.trmnl.us/badge/installs?recipe=28496)                                            |
+| **Forks**          | `![Forks](https://badges.trmnl.us/badge/forks?recipe=28496)`                                                  | ![Forks](https://badges.trmnl.us/badge/forks?recipe=28496)                                                  |
+| **Connections**    | `![Connections](https://badges.trmnl.us/badge/connections?recipe=28496)`                                      | ![Connections](https://badges.trmnl.us/badge/connections?recipe=28496)                                      |
+| **Pretty Format**  | `![Installs](https://badges.trmnl.us/badge/installs?recipe=9917&pretty)`                                      | ![Installs](https://badges.trmnl.us/badge/installs?recipe=9917&pretty)                                      |
+| **Custom Label**   | `![Downloads](https://badges.trmnl.us/badge/installs?recipe=28496&label=Download%20Count)`                    | ![Downloads](https://badges.trmnl.us/badge/installs?recipe=28496&label=Download%20Count)                    |
+| **Linked Badge**   | `[![Installs](https://badges.trmnl.us/badge/installs?recipe=28496)](https://trmnl.com/recipes/28496)`         | [![Installs](https://badges.trmnl.us/badge/installs?recipe=28496)](https://trmnl.com/recipes/28496)         |
+| **Customizations** | `![Installs](https://badges.trmnl.us/badge/installs?recipe=28496&glyph=white&color=D03EB5&labelColor=537BCA)` | ![Installs](https://badges.trmnl.us/badge/installs?recipe=28496&glyph=white&color=D03EB5&labelColor=537BCA) |
 
 ## Badge URL Query Parameters
 
@@ -74,14 +74,14 @@ https://trmnl.com/recipes/28496
 \* Either `recipe` or `userId` is required. Use `recipe` for single recipe badges, `userId` for author badges.
 
 > [!TIP]
-> Use the **[TRMNL Badge Builder](https://hossain-khan.github.io/trmnl-badges/)** to generate badge markup, or the **[Author Badge Builder](https://hossain-khan.github.io/trmnl-badges/author-badge.html)** for author badges.
+> Use the **[TRMNL Badge Builder](https://badges.trmnl.us/)** to generate badge markup, or the **[Author Badge Builder](https://badges.trmnl.us/author-badge.html)** for author badges.
 
 ### HTML Usage
 
 ```html
-<img src="https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496" alt="Installs" />
-<img src="https://trmnl-badges.gohk.xyz/badge/forks?recipe=28496" alt="Forks" />
-<img src="https://trmnl-badges.gohk.xyz/badge/connections?recipe=28496" alt="Connections" />
+<img src="https://badges.trmnl.us/badge/installs?recipe=28496" alt="Installs" />
+<img src="https://badges.trmnl.us/badge/forks?recipe=28496" alt="Forks" />
+<img src="https://badges.trmnl.us/badge/connections?recipe=28496" alt="Connections" />
 ```
 
 <details><summary>Examples</summary>
@@ -89,37 +89,37 @@ https://trmnl.com/recipes/28496
 ### Installs Badge
 
 ```
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496
+https://badges.trmnl.us/badge/installs?recipe=28496
 ```
 
 ### Forks Badge
 
 ```
-https://trmnl-badges.gohk.xyz/badge/forks?recipe=28496
+https://badges.trmnl.us/badge/forks?recipe=28496
 ```
 
 ### Connections Badge
 
 ```
-https://trmnl-badges.gohk.xyz/badge/connections?recipe=28496
+https://badges.trmnl.us/badge/connections?recipe=28496
 ```
 
 ### Badge with Pretty Formatting (e.g., 2.7K)
 
 ```
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&pretty
+https://badges.trmnl.us/badge/installs?recipe=28496&pretty
 ```
 
 ### Custom Label
 
 ```
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&label=Download%20Count
+https://badges.trmnl.us/badge/installs?recipe=28496&label=Download%20Count
 ```
 
 ### Scaled Badge (2x size)
 
 ```
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&scale=2
+https://badges.trmnl.us/badge/installs?recipe=28496&scale=2
 ```
 
 </details>
@@ -130,29 +130,29 @@ Author badges display **combined statistics** across all recipes published by a 
 
 ### Finding Your User ID
 
-Your user ID can be found by using the [Badge Builder](https://hossain-khan.github.io/trmnl-badges/) — enter any of your recipe URLs and your user ID will be detected automatically.
+Your user ID can be found by using the [Badge Builder](https://badges.trmnl.us/) — enter any of your recipe URLs and your user ID will be detected automatically.
 
 ### Author Badge Examples
 
 | Badge Type            | Code                                                                                | Preview                                                                           |
 | --------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| **Recipes**           | `![Recipes](https://trmnl-badges.gohk.xyz/badge/recipes?userId=364)`                | ![Recipes](https://trmnl-badges.gohk.xyz/badge/recipes?userId=364)                |
-| **Total Installs**    | `![Total Installs](https://trmnl-badges.gohk.xyz/badge/installs?userId=364)`        | ![Total Installs](https://trmnl-badges.gohk.xyz/badge/installs?userId=364)        |
-| **Total Forks**       | `![Total Forks](https://trmnl-badges.gohk.xyz/badge/forks?userId=364)`              | ![Total Forks](https://trmnl-badges.gohk.xyz/badge/forks?userId=364)              |
-| **Total Connections** | `![Total Connections](https://trmnl-badges.gohk.xyz/badge/connections?userId=364)`  | ![Total Connections](https://trmnl-badges.gohk.xyz/badge/connections?userId=364)  |
-| **Pretty Format**     | `![Total Installs](https://trmnl-badges.gohk.xyz/badge/installs?userId=364&pretty)` | ![Total Installs](https://trmnl-badges.gohk.xyz/badge/installs?userId=364&pretty) |
+| **Recipes**           | `![Recipes](https://badges.trmnl.us/badge/recipes?userId=364)`                | ![Recipes](https://badges.trmnl.us/badge/recipes?userId=364)                |
+| **Total Installs**    | `![Total Installs](https://badges.trmnl.us/badge/installs?userId=364)`        | ![Total Installs](https://badges.trmnl.us/badge/installs?userId=364)        |
+| **Total Forks**       | `![Total Forks](https://badges.trmnl.us/badge/forks?userId=364)`              | ![Total Forks](https://badges.trmnl.us/badge/forks?userId=364)              |
+| **Total Connections** | `![Total Connections](https://badges.trmnl.us/badge/connections?userId=364)`  | ![Total Connections](https://badges.trmnl.us/badge/connections?userId=364)  |
+| **Pretty Format**     | `![Total Installs](https://badges.trmnl.us/badge/installs?userId=364&pretty)` | ![Total Installs](https://badges.trmnl.us/badge/installs?userId=364&pretty) |
 
 ### Author Badge HTML Usage
 
 ```html
-<img src="https://trmnl-badges.gohk.xyz/badge/recipes?userId=364" alt="Recipes" />
-<img src="https://trmnl-badges.gohk.xyz/badge/installs?userId=364" alt="Total Installs" />
-<img src="https://trmnl-badges.gohk.xyz/badge/forks?userId=364" alt="Total Forks" />
-<img src="https://trmnl-badges.gohk.xyz/badge/connections?userId=364" alt="Total Connections" />
+<img src="https://badges.trmnl.us/badge/recipes?userId=364" alt="Recipes" />
+<img src="https://badges.trmnl.us/badge/installs?userId=364" alt="Total Installs" />
+<img src="https://badges.trmnl.us/badge/forks?userId=364" alt="Total Forks" />
+<img src="https://badges.trmnl.us/badge/connections?userId=364" alt="Total Connections" />
 ```
 
 > [!TIP]
-> Use the **[Author Badge Builder](https://hossain-khan.github.io/trmnl-badges/author-badge.html)** for a visual way to generate author badges with live previews and per-recipe breakdowns.
+> Use the **[Author Badge Builder](https://badges.trmnl.us/author-badge.html)** for a visual way to generate author badges with live previews and per-recipe breakdowns.
 
 ## JSON Proxy API
 

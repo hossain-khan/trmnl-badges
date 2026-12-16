@@ -6,7 +6,7 @@ Public-facing documentation for the JSON proxy API provided by the `trmnl-badges
 
 ## 1. Service Information
 
-- **Production Base URL:** `https://trmnl-badges.gohk.xyz`
+- **Production Base URL:** `https://badges.trmnl.us`
 - **Source Repository:** `https://github.com/hossain-khan/trmnl-badges`
 - **Issue Tracker:** `https://github.com/hossain-khan/trmnl-badges/issues`
 
@@ -39,7 +39,7 @@ Fetches metadata and usage statistics for a single TRMNL recipe.
 
 ```http
 GET /api/stats?recipe=28496 HTTP/1.1
-Host: trmnl-badges.gohk.xyz
+Host: badges.trmnl.us
 Accept: application/json
 ```
 
@@ -127,7 +127,7 @@ Fetches all published recipes and aggregated metadata for a specific TRMNL user/
 
 ```http
 GET /api/recipes?user_id=364 HTTP/1.1
-Host: trmnl-badges.gohk.xyz
+Host: badges.trmnl.us
 Accept: application/json
 ```
 

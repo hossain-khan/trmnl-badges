@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-BASE_URL="${BASE_URL:-https://trmnl-badges.gohk.xyz}"
+BASE_URL="${BASE_URL:-https://badges.trmnl.us}"
 BASE_URL="${BASE_URL%/}"
 HEALTH_RETRIES="${HEALTH_RETRIES:-24}"
 HEALTH_RETRY_DELAY_SECONDS="${HEALTH_RETRY_DELAY_SECONDS:-5}"

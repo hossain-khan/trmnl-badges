@@ -1,17 +1,17 @@
 # TRMNL Badges
 
-> Dynamic SVG badge generator for TRMNL recipe statistics. Badge API at https://trmnl-badges.gohk.xyz — Badge Builder UI at https://hossain-khan.github.io/trmnl-badges/
+> Dynamic SVG badge generator for TRMNL recipe statistics. Badge API at https://badges.trmnl.us — Badge Builder UI at https://badges.trmnl.us/
 
 TRMNL Badges generates SVG badges displaying install counts, fork counts, and connection stats for TRMNL recipes and authors. Badges are compatible with GitHub README files and any HTML page.
 
 ## Badge Builders (Interactive UI)
 
-- [Single Recipe Badge Builder](https://hossain-khan.github.io/trmnl-badges/): Build badges for a single TRMNL recipe by recipe ID.
-- [Author Badge Builder](https://hossain-khan.github.io/trmnl-badges/author-badge.html): Build aggregated badges for all recipes by a TRMNL author (by user ID).
+- [Single Recipe Badge Builder](https://badges.trmnl.us/): Build badges for a single TRMNL recipe by recipe ID.
+- [Author Badge Builder](https://badges.trmnl.us/author-badge.html): Build aggregated badges for all recipes by a TRMNL author (by user ID).
 
 ## Badge API Endpoints
 
-All badge endpoints return `image/svg+xml`. Base URL: `https://trmnl-badges.gohk.xyz`
+All badge endpoints return `image/svg+xml`. Base URL: `https://badges.trmnl.us`
 
 - `GET /badge/installs?recipe=<id>` — SVG badge showing install count for a recipe.
 - `GET /badge/forks?recipe=<id>` — SVG badge showing fork count for a recipe.
