@@ -3,6 +3,12 @@ main = "./src/index.ts"
 compatibility_date = "2025-08-01"
 vars = { NODE_ENV = "production" }
 
+[build]
+command = "npm run build:assets"
+
+[assets]
+directory = "./dist"
+
 [observability.logs]
 enabled = true
 invocation_logs = true

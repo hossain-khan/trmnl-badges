@@ -114,11 +114,11 @@ function parseGlyph(glyph: string | undefined): TRMNLGlyph | undefined {
 
 const app = new Hono<{ Bindings: Bindings }>({ strict: false });
 
-// Enable CORS for GitHub Pages and other origins
+// Enable CORS for GitHub Pages, custom domain, and local dev origins
 app.use(
   '*',
   cors({
-    origin: ['https://hossain-khan.github.io', 'http://localhost:8787'],
+    origin: ['https://badges.trmnl.us', 'https://hossain-khan.github.io', 'http://localhost:8787'],
     allowMethods: ['GET', 'OPTIONS'],
     allowHeaders: ['Content-Type'],
     maxAge: 600,
