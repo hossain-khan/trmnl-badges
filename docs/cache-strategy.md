@@ -51,7 +51,7 @@ This decoupling ensures:
 - Add or bump a query version parameter in the consumer URL, for example:
 
 ```text
-https://trmnl-badges.gohk.xyz/badge/installs?recipe=28496&v=20260308
+https://badges.trmnl.us/badge/installs?recipe=28496&v=20260308
 ```
 
 - Because cache keys include the full URL, this creates an immediate new cache key.
