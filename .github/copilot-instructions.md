@@ -221,7 +221,9 @@ No secrets or API keys are required for the TRMNL API (it is public). The only C
 | `integration.yml` | Push to main, PRs | type-check → unit tests → live integration tests (`scripts/integration-test.sh`) |
 | `pages.yml`       | Push to main      | Deploy repo to GitHub Pages (badge builder HTML)                                 |
 
-The integration test script sends real HTTP requests to the deployed Worker. It is not run in the standard unit test suite.
+The integration test script sends real HTTP requests to the local Wrangler server. It is not run in the standard unit test suite.
+
+**Cloudflare Workers Auto-Deploy:** Cloudflare's Git integration automatically builds and deploys the Worker (including static assets in `dist/` via `wrangler.toml` `[build]`) whenever changes are pushed/merged to `main`. Manual `npm run deploy` is not required for normal merges to `main`.
 
 ---
 
@@ -254,4 +256,4 @@ The integration test script sends real HTTP requests to the deployed Worker. It 
    - `gh pr create --title "Release v<version>"`
 8. Create GitHub Release notes (via CLI or web UI):
    - `gh release create <version> --generate-notes`
-9. Deploy to Cloudflare Workers: `npm run deploy`
+9. Cloudflare Workers automatically deploys on merge to `main` (manual fallback: `npm run deploy`)
