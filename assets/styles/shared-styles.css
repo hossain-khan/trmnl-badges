@@ -7,6 +7,10 @@
      author-badge.html → <body class="author-page">
    ============================================================================= */
 
+:root {
+  interpolate-size: allow-keywords;
+}
+
 /* -----------------------------------------------------------------------------
    Reset
    ----------------------------------------------------------------------------- */
@@ -96,22 +100,67 @@ h1 {
 }
 
 /* -----------------------------------------------------------------------------
-   Navigation Pill
+   Builder Mode Switcher
    ----------------------------------------------------------------------------- */
-.nav-pill {
-  display: inline-flex;
-  align-items: center;
+.mode-switcher {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px;
-  margin-left: 8px;
-  color: #c73d2a;
-  text-decoration: none;
-  font-size: 12px;
-  transition: color 0.2s;
+  padding: 5px;
+  margin-bottom: 24px;
+  background: #f4f4f6;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
 }
 
-.nav-pill:hover {
-  color: #a73525;
-  text-decoration: underline;
+.mode-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.mode-tab svg {
+  flex-shrink: 0;
+  color: #777;
+  transition: color 0.2s ease;
+}
+
+.mode-tab:hover {
+  color: #c73d2a;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.mode-tab:hover svg {
+  color: #f8654b;
+}
+
+.mode-tab:focus-visible {
+  outline: 2px solid #f8654b;
+  outline-offset: 2px;
+}
+
+.mode-tab[aria-current='page'] {
+  background: #ffffff;
+  color: #1f1f23;
+  font-weight: 600;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.mode-tab[aria-current='page'] svg {
+  color: #f8654b;
 }
 
 /* -----------------------------------------------------------------------------
@@ -606,6 +655,31 @@ button:active {
 
 .author-page .customize-panel.open {
   transition: max-height 0.3s ease-in;
+}
+
+@supports (interpolate-size: allow-keywords) {
+  .customize-panel {
+    max-height: none;
+    block-size: 0;
+  }
+
+  .recipe-page .customize-panel {
+    transition: block-size 0.35s ease;
+  }
+
+  .author-page .customize-panel {
+    transition: block-size 0.25s ease-out;
+  }
+
+  .recipe-page .customize-panel.open,
+  .author-page .customize-panel.open {
+    max-height: none;
+    block-size: auto;
+  }
+
+  .author-page .customize-panel.open {
+    transition: block-size 0.3s ease-in;
+  }
 }
 
 /* -----------------------------------------------------------------------------
@@ -1405,6 +1479,31 @@ code {
   transition: max-height 0.3s ease-in;
 }
 
+@supports (interpolate-size: allow-keywords) {
+  .recipe-badges-container {
+    max-height: none;
+    block-size: 0;
+    transition: block-size 0.3s ease-out;
+  }
+
+  .recipe-badges-container.expanded {
+    max-height: none;
+    block-size: auto;
+    transition: block-size 0.3s ease-in;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .customize-panel,
+  .recipe-badges-container,
+  .mode-tab,
+  .mode-tab svg,
+  .new-badge {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
 .recipe-badges-content {
   padding: 16px;
   border-top: 1px solid #e0e0e0;
@@ -1664,6 +1763,10 @@ code {
 
   .subtitle {
     font-size: 13px;
+  }
+
+  .mode-switcher {
+    grid-template-columns: 1fr;
   }
 
   /* author-page only */

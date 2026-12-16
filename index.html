@@ -151,28 +151,43 @@
         </div>
         <div class="header-text">
           <h1>Badge Builder</h1>
-          <p class="subtitle">
-            Create customized GitHub badges for your TRMNL recipes |<a
-              id="authorBadgeLink"
-              href="author-badge.html"
-              class="nav-pill"
-              ><svg
-                xmlns="http://www.w3.org/2000/svg"
-                height="14"
-                width="14"
-                viewBox="0 -960 960 960"
-                fill="currentColor"
-                style="vertical-align: -2px"
-              >
-                <path
-                  d="M664-121q-8-2-15-7l-120-70q-14-8-21.5-21.5T500-249v-141q0-16 7.5-29.5T529-441l120-70q7-5 15-7t16-2q8 0 15.5 2.5T710-511l120 70q14 8 22 21.5t8 29.5v141q0 16-8 29.5T830-198l-120 70q-7 4-14.5 6.5T680-119q-8 0-16-2ZM287-527q-47-47-47-113t47-113q47-47 113-47t113 47q47 47 47 113t-47 113q-47 47-113 47t-113-47ZM80-160v-112q0-33 17-62t47-44q51-26 115-44t141-18h14q6 0 12 2-8 18-13.5 37.5T404-360h-4q-71 0-127.5 18T180-306q-9 5-14.5 14t-5.5 20v32h252q6 21 16 41.5t22 38.5H80Zm376.5-423.5Q480-607 480-640t-23.5-56.5Q433-720 400-720t-56.5 23.5Q320-673 320-640t23.5 56.5Q367-560 400-560t56.5-23.5ZM400-640Zm12 400Zm174-166 94 55 94-55-94-54-94 54Zm124 208 90-52v-110l-90 53v109Zm-150-52 90 53v-109l-90-53v109Z"
-                />
-              </svg>
-              Create author badges <span class="new-badge">New</span></a
-            >
-          </p>
+          <p class="subtitle">Create customized GitHub badges for your TRMNL recipes</p>
         </div>
       </div>
+
+      <nav class="mode-switcher" aria-label="Builder mode">
+        <a href="index.html" class="mode-tab" aria-current="page">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="16"
+            width="16"
+            viewBox="0 -960 960 960"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm80-80h400v-80H280v80Zm0-160h400v-80H280v80Zm0-160h240v-80H280v80Z"
+            />
+          </svg>
+          <span>Single Recipe</span>
+        </a>
+        <a id="authorBadgeLink" href="author-badge.html" class="mode-tab">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="16"
+            width="16"
+            viewBox="0 -960 960 960"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M664-121q-8-2-15-7l-120-70q-14-8-21.5-21.5T500-249v-141q0-16 7.5-29.5T529-441l120-70q7-5 15-7t16-2q8 0 15.5 2.5T710-511l120 70q14 8 22 21.5t8 29.5v141q0 16-8 29.5T830-198l-120 70q-7 4-14.5 6.5T680-119q-8 0-16-2ZM287-527q-47-47-47-113t47-113q47-47 113-47t113 47q47 47 47 113t-47 113q-47 47-113 47t-113-47ZM80-160v-112q0-33 17-62t47-44q51-26 115-44t141-18h14q6 0 12 2-8 18-13.5 37.5T404-360h-4q-71 0-127.5 18T180-306q-9 5-14.5 14t-5.5 20v32h252q6 21 16 41.5t22 38.5H80Zm376.5-423.5Q480-607 480-640t-23.5-56.5Q433-720 400-720t-56.5 23.5Q320-673 320-640t23.5 56.5Q367-560 400-560t56.5-23.5ZM400-640Zm12 400Zm174-166 94 55 94-55-94-54-94 54Zm124 208 90-52v-110l-90 53v109Zm-150-52 90 53v-109l-90-53v109Z"
+            />
+          </svg>
+          <span>Author Badges</span>
+          <span class="new-badge">New</span>
+        </a>
+      </nav>
 
       <form id="badgeForm">
         <!-- Recipe Input -->
@@ -772,7 +787,7 @@
         } else {
           if (!recipeInputTouched) {
             recipeFeedback.className = 'recipe-feedback';
-            recipeFeedback.innerHTML = '';
+            recipeFeedback.replaceChildren();
             return;
           }
           recipeFeedback.className = 'recipe-feedback error';
@@ -812,8 +827,7 @@
           img.src = data.icon_url;
           img.alt = data.name;
           img.loading = 'lazy';
-          recipeThumbnail.innerHTML = '';
-          recipeThumbnail.appendChild(img);
+          recipeThumbnail.replaceChildren(img);
         } else {
           recipeThumbnail.innerHTML = `<svg width="160" height="162" viewBox="0 0 160 162" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M43.2322 11.3438L85.6168 27.2379L77.7459 48.2271L35.3613 32.3328L43.2322 11.3438Z" fill="#F8654B"/><path fill-rule="evenodd" clip-rule="evenodd" d="M111.192 6.1543L125.192 49.2018L103.875 56.1345L89.875 13.0871L111.192 6.1543Z" fill="#F8654B"/><path fill-rule="evenodd" clip-rule="evenodd" d="M157.609 56.0668L132.682 93.8519L113.971 81.5078L138.898 43.7227L157.609 56.0668Z" fill="#F8654B"/><path fill-rule="evenodd" clip-rule="evenodd" d="M147.533 123.466L102.449 127.536L100.434 105.211L145.517 101.141L147.533 123.466Z" fill="#F8654B"/><path fill-rule="evenodd" clip-rule="evenodd" d="M88.5468 157.611L57.2559 124.901L73.4541 109.406L104.745 142.116L88.5468 157.611Z" fill="#F8654B"/><path fill-rule="evenodd" clip-rule="evenodd" d="M25.0723 132.804L31.1366 87.9453L53.3508 90.9484L47.2865 135.808L25.0723 132.804Z" fill="#F8654B"/><path fill-rule="evenodd" clip-rule="evenodd" d="M4.9082 67.6809L43.7612 44.4531L55.2636 63.6933L16.4107 86.921L4.9082 67.6809Z" fill="#F8654B"/></svg>`;
         }
@@ -871,14 +885,13 @@
           return;
         }
 
-        previewImage.innerHTML = '';
+        previewImage.replaceChildren();
         previewImage.classList.add('shimmer');
         const img = document.createElement('img');
         img.alt = 'Badge Preview';
         img.onload = () => {
           previewImage.classList.remove('shimmer');
-          previewImage.innerHTML = '';
-          previewImage.appendChild(img);
+          previewImage.replaceChildren(img);
         };
         img.onerror = () => previewImage.classList.remove('shimmer');
         img.src = url;
