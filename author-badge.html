@@ -581,9 +581,9 @@
       function extractRecipeIdFromInput(input) {
         input = input.trim();
 
-        // If it's a URL, extract the recipe ID
+        // If it's a URL, extract the recipe ID (supports both /recipes/1234 and /recipes/plugin-slug-1234)
         if (input.includes('/')) {
-          const match = input.match(/\/recipes\/(\d+)/);
+          const match = input.match(/\/recipes\/(?:[^/?#]*-)?(\d+)(?:[/?#.]|$)/);
           return match ? match[1] : null;
         }
 
