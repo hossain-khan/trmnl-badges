@@ -1318,4 +1318,24 @@ describe('TRMNL Badges API', () => {
       consoleWarnMock.mockRestore();
     });
   });
+
+  describe('CORS', () => {
+    it('should allow requests from badges.trmnl.us and hossain-khan.github.io', async () => {
+      for (const origin of ['https://badges.trmnl.us', 'https://hossain-khan.github.io']) {
+        const response = await app.request('/health', {
+          headers: { Origin: origin },
+        });
+        expect(response.status).toBe(200);
+        expect(response.headers.get('Access-Control-Allow-Origin')).toBe(origin);
+      }
+    });
+
+    it('should not set Access-Control-Allow-Origin for disallowed origins', async () => {
+      const response = await app.request('/health', {
+        headers: { Origin: 'https://example.com' },
+      });
+      expect(response.status).toBe(200);
+      expect(response.headers.get('Access-Control-Allow-Origin')).toBeNull();
+    });
+  });
 });
