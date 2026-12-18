@@ -46,6 +46,10 @@ Your recipe ID can be found in the URL of your [recipe page](https://trmnl.com/r
 https://trmnl.com/recipes/28496
                           ^^^^^
                         (Recipe ID)
+
+https://trmnl.com/recipes/peanuts-comics-28496
+                                         ^^^^^
+                                      (Recipe ID)
 ```
 
 ### Badge Examples
